@@ -89,7 +89,7 @@
   <div class="container">
     <p class="overline" data-aos="fade-up">La solución</p>
     <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
-      Tres ambientes. Una experiencia <em>personalizada.</em>
+      Cuatro ambientes. Una experiencia <em>personalizada.</em>
     </h2>
     <p class="section-lead" data-aos="fade-up" data-aos-delay="100">
       Cada usuario completa un test emocional y es dirigido al espacio que realmente necesita en ese momento.
@@ -134,11 +134,24 @@
           <button class="btn btn-primary room-btn">Explorar este cuarto</button>
         </div>
       </div>
+
+      <!-- Cuarto de Estimulación -->
+      <div class="room-card estimulacion" data-aos="fade-up" data-aos-delay="300" onclick="openModal(3)">
+        <div class="room-image">
+          <img src="./assets/estimulacion.png" alt="Cuarto de Estimulación">
+        </div>
+        <div class="room-content">
+          <p class="room-tag">04 — Activación cognitiva</p>
+          <h3 class="room-name">Cuarto de Estimulación</h3>
+          <p class="room-desc">Desafíos sensoriales y cognitivos diseñados para activar tu mente y reconectar con tu energía creativa.</p>
+          <button class="btn btn-primary room-btn">Explorar este cuarto</button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ====== MODAL MEJORADO (más pequeño) ====== -->
+<!-- ====== MODAL ====== -->
 <div id="roomModal" class="modal">
   <div class="modal-content">
     <button class="modal-close" onclick="closeModal()">✕</button>
@@ -163,6 +176,7 @@
     </div>
   </div>
 </div>
+
 <!-- ====== PROCESO ====== -->
 <section id="proceso">
   <div class="container">

@@ -86,6 +86,18 @@ const rooms = [
       "Activación del sistema nervioso parasimpático",
       "Sensación de paz y reconexión"
     ]
+  },
+  {
+    title: "Cuarto de Estimulación",
+    tag: "Activación cognitiva",
+    image: "./assets/estimulacion.png",
+    desc: "Un espacio diseñado para despertar los sentidos y activar el cerebro a través de desafíos sensoriales, luz, sonido y ejercicios cognitivos. Ideal cuando necesitás energía, enfoque y creatividad.",
+    benefits: [
+      "Estimulación multisensorial con luz, sonido y texturas",
+      "Ejercicios cognitivos de atención y memoria",
+      "Activación del estado de flow y concentración",
+      "Ideal para bloqueos creativos o fatiga mental"
+    ]
   }
 ];
 
