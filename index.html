@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuarto de la Ira — Centro de Catarsis y Bienestar</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- AOS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    
+    <!-- Estilos externos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ====== NAV ====== -->
+<nav id="navbar">
+  <div class="nav-logo">CUARTO<span>.</span>ira</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#problema">El problema</a></li>
+    <li><a href="#cuartos">Los cuartos</a></li>
+    <li><a href="#proceso">Proceso</a></li>
+    <li><a href="#publico">Público</a></li>
+    <li><a href="#impacto">Impacto</a></li>
+    <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ====== HERO ====== -->
+<section class="hero" id="inicio">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <div class="hero-badge">Centro de Catarsis y Bienestar · Sincelejo, Sucre</div>
+
+  <h1>CUARTO<br>DE LA <em>IRA</em></h1>
+
+  <p class="hero-sub">
+    Un espacio seguro donde tus emociones encuentran su canal. Diagnóstico. Acción. Liberación.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="#cuartos" class="btn btn-primary">Explorar espacios</a>
+    <a href="#proceso" class="btn btn-outline">¿Cómo funciona?</a>
+  </div>
+
+  <div class="scroll-indicator">Scroll</div>
+</section>
+
+<!-- ====== PROBLEMA ====== -->
+<section id="problema">
+  <div class="container">
+    <p class="overline" data-aos="fade-up">El problema</p>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
+      La sociedad está en una <em>olla de presión</em> emocional
+    </h2>
+    <p class="section-lead" data-aos="fade-up" data-aos-delay="100">
+      El estrés crónico, la rabia reprimida y la ansiedad han alcanzado niveles críticos. Hoy no existe un canal seguro y accesible para liberar emociones intensas sin el estigma de la terapia tradicional.
+    </p>
+
+    <div class="stats-grid">
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+        <span class="stat-num">+30%</span>
+        <p class="stat-label">aumento en trastornos de ansiedad a nivel global</p>
+        <p class="stat-source">OMS, 2022</p>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="80">
+        <span class="stat-num">30%</span>
+        <p class="stat-label">reducción del riesgo cardiovascular al canalizar emociones intensas</p>
+        <p class="stat-source">APA, 2023</p>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="160">
+        <span class="stat-num">0</span>
+        <p class="stat-label">centros de catarsis existentes en el mercado regional actual</p>
+        <p class="stat-source">Análisis de mercado local</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CUARTOS ====== -->
+<section id="cuartos">
+  <div class="container">
+    <p class="overline" data-aos="fade-up">La solución</p>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
+      Tres ambientes. Una experiencia <em>personalizada.</em>
+    </h2>
+    <p class="section-lead" data-aos="fade-up" data-aos-delay="100">
+      Cada usuario completa un test emocional y es dirigido al espacio que realmente necesita en ese momento.
+    </p>
+
+    <div class="rooms-grid">
+      <!-- Cuarto de Ira -->
+      <div class="room-card ira" data-aos="fade-up" data-aos-delay="0" onclick="openModal(0)">
+        <div class="room-image">
+          <img src="./assets/ira.png" alt="Cuarto de Ira">
+        </div>
+        <div class="room-content">
+          <p class="room-tag">01 — Descarga física</p>
+          <h3 class="room-name">Cuarto de Ira</h3>
+          <p class="room-desc">Libera tu rabia en un entorno seguro destruyendo objetos. Perfecto para descargar tensión acumulada.</p>
+          <button class="btn btn-primary room-btn">Explorar este cuarto</button>
+        </div>
+      </div>
+
+      <!-- Cuarto de Estrés -->
+      <div class="room-card estres" data-aos="fade-up" data-aos-delay="100" onclick="openModal(1)">
+        <div class="room-image">
+          <img src="./assets/estres.png" alt="Cuarto de Estrés">
+        </div>
+        <div class="room-content">
+          <p class="room-tag">02 — Descompresión</p>
+          <h3 class="room-name">Cuarto de Estrés</h3>
+          <p class="room-desc">Actividades lúdicas y dinámicas para liberar el estrés acumulado. Ideal para profesionales de alta presión.</p>
+          <button class="btn btn-primary room-btn">Explorar este cuarto</button>
+        </div>
+      </div>
+
+      <!-- Cuarto de Relajación -->
+      <div class="room-card relax" data-aos="fade-up" data-aos-delay="200" onclick="openModal(2)">
+        <div class="room-image">
+          <img src="./assets/relax.png" alt="Cuarto de Relajación">
+        </div>
+        <div class="room-content">
+          <p class="room-tag">03 — Inmersión sensorial</p>
+          <h3 class="room-name">Cuarto de Relajación</h3>
+          <p class="room-desc">Meditación guiada, sonidos de baja frecuencia y tecnología háptica para una relajación profunda.</p>
+          <button class="btn btn-primary room-btn">Explorar este cuarto</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== MODAL MEJORADO (más pequeño) ====== -->
+<div id="roomModal" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    
+    <div class="modal-image">
+      <img id="modalImage" src="" alt="Imagen del cuarto">
+    </div>
+    
+    <div class="modal-info">
+      <span id="modalTag" class="modal-tag"></span>
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <p id="modalDesc" class="modal-desc"></p>
+      
+      <div class="modal-benefits">
+        <h3>¿Qué vas a experimentar?</h3>
+        <ul id="modalBenefits"></ul>
+      </div>
+      
+      <button onclick="goToTest()" class="btn btn-primary modal-reserve-btn">
+        Quiero vivir esta experiencia
+      </button>
+    </div>
+  </div>
+</div>
+<!-- ====== PROCESO ====== -->
+<section id="proceso">
+  <div class="container">
+    <p class="overline" data-aos="fade-up">¿Cómo funciona?</p>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
+      Diagnóstico. Acción. <em>Equilibrio.</em>
+    </h2>
+
+    <div class="steps-wrapper">
+      <div class="step" data-aos="fade-up" data-aos-delay="0">
+        <div class="step-circle">1</div>
+        <p class="step-title">Llegás</p>
+        <p class="step-desc">Reservás tu sesión y te registrás en el centro</p>
+      </div>
+      <div class="step" data-aos="fade-up" data-aos-delay="80">
+        <div class="step-circle">2</div>
+        <p class="step-title">Test emocional</p>
+        <p class="step-desc">Completás una evaluación psicométrica rápida</p>
+      </div>
+      <div class="step" data-aos="fade-up" data-aos-delay="160">
+        <div class="step-circle">3</div>
+        <p class="step-title">Diagnóstico</p>
+        <p class="step-desc">El software te asigna el cuarto indicado</p>
+      </div>
+      <div class="step" data-aos="fade-up" data-aos-delay="240">
+        <div class="step-circle">4</div>
+        <p class="step-title">Liberás</p>
+        <p class="step-desc">Vivís la experiencia en un entorno seguro</p>
+      </div>
+      <div class="step" data-aos="fade-up" data-aos-delay="320">
+        <div class="step-circle">5</div>
+        <p class="step-title">Salís equilibrado</p>
+        <p class="step-desc">Con herramientas para sostener tu bienestar</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== PÚBLICO OBJETIVO ====== -->
+<section id="publico">
+  <div class="container">
+    <p class="overline" data-aos="fade-up">Público objetivo</p>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
+      Para quienes <em>viven al límite.</em>
+    </h2>
+
+    <div class="who-grid">
+      <div class="who-card" data-aos="fade-up" data-aos-delay="0">Jóvenes profesionales</div>
+      <div class="who-card" data-aos="fade-up" data-aos-delay="60">Estudiantes universitarios</div>
+      <div class="who-card" data-aos="fade-up" data-aos-delay="120">Personal de salud</div>
+      <div class="who-card" data-aos="fade-up" data-aos-delay="180">Trabajadores del sector financiero</div>
+      <div class="who-card" data-aos="fade-up" data-aos-delay="240">Personas con estrés crónico</div>
+      <div class="who-card" data-aos="fade-up" data-aos-delay="300">Empresas y equipos de trabajo</div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== IMPACTO ====== -->
+<section id="impacto">
+  <div class="container">
+    <p class="overline" data-aos="fade-up">Por qué importa</p>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
+      Impacto más allá de la <em>salud mental.</em>
+    </h2>
+
+    <div class="impact-grid">
+      <div class="impact-card" data-aos="fade-up" data-aos-delay="0">
+        <span class="impact-icon">🧠</span>
+        <p class="impact-title">Preventivo</p>
+        <p class="impact-desc">Democratiza el acceso a la liberación emocional sin el estigma de la terapia tradicional.</p>
+      </div>
+      <div class="impact-card" data-aos="fade-up" data-aos-delay="80">
+        <span class="impact-icon">♻️</span>
+        <p class="impact-title">Sostenible</p>
+        <p class="impact-desc">Modelo de economía circular: residuos industriales transformados en insumos del Cuarto de Ira.</p>
+      </div>
+      <div class="impact-card" data-aos="fade-up" data-aos-delay="160">
+        <span class="impact-icon">💼</span>
+        <p class="impact-title">Generador de empleo</p>
+        <p class="impact-desc">Crea puestos para psicólogos y personal logístico en la región de Sucre.</p>
+      </div>
+      <div class="impact-card" data-aos="fade-up" data-aos-delay="240">
+        <span class="impact-icon">🚀</span>
+        <p class="impact-title">Disruptivo</p>
+        <p class="impact-desc">Primer servicio de diagnóstico-acción emocional en el mercado regional. Sin competencia directa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CONTACTO ====== -->
+<section id="contacto">
+  <div class="container">
+    <div class="contact-box">
+      <p class="overline" data-aos="fade-up">Contacto</p>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="50">
+        ¿Querés saber <em>más?</em>
+      </h2>
+      <p class="section-lead" data-aos="fade-up" data-aos-delay="100" style="margin: 0 auto 0.5rem;">
+        Dejanos tu mensaje y te contactamos.
+      </p>
+
+      <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="input-group">
+          <input type="text" class="form-input" placeholder="Tu nombre" required>
+          <input type="email" class="form-input" placeholder="Tu correo" required>
+        </div>
+        <textarea class="form-textarea" placeholder="Tu mensaje..." required></textarea>
+        <button type="submit" class="btn btn-primary" style="align-self:center; padding: 14px 48px;">
+          Enviar mensaje
+        </button>
+      </form>
+
+      <p id="form-success" style="display:none; color:#5DCAA5; margin-top:1rem; font-size:14px;">
+        ¡Mensaje recibido! Te responderemos pronto.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer>
+  <div class="footer-logo">CUARTO<span>.</span>ira</div>
+  <div class="footer-divider"></div>
+  <p class="footer-credits">
+    Un proyecto de <strong>Pamela Bettin</strong> &amp; <strong>Wendy Jhoana Madrid</strong><br>
+    Programa de Psicología — Sexto Semestre<br>
+    <strong>Corporación Universitaria del Caribe — CECAR</strong><br>
+    Docente: Jorge Eduardo Navarro Obeid · Sincelejo, Sucre · 2026
+  </p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
